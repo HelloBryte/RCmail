@@ -1,5 +1,7 @@
 # RCmail — AI 中俄商务邮件助手
 
+[![CI](https://github.com/HelloBryte/RCmail/actions/workflows/ci.yml/badge.svg)](https://github.com/HelloBryte/RCmail/actions/workflows/ci.yml)
+
 RCmail turns a short Chinese description of what you want to say into a ready-to-send
 Russian business email, then lets you refine it through multi-turn natural-language
 instructions. Every draft comes back with a Chinese translation side by side, so the
